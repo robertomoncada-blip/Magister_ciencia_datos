@@ -1,0 +1,6 @@
+variante,silhouette,davies_bouldin,ARI_vs_base
+"Base (14 vars, log+z, mediana)",0.236,1.569,1.0
+Imputar 0 si PAYMENTS = 0,0.24,1.551,0.949
+Escalado robusto (mediana/IQR),0.268,1.215,0.397
+17 vars (incluye TENURE y conteos),0.217,1.688,0.852
+"12 vars (sin CREDIT_LIMIT ni PRC_FULL_PAYMENT, las de menor η²)",0.27,1.38,0.89
