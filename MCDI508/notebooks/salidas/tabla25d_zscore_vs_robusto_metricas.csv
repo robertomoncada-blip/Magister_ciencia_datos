@@ -1,0 +1,3 @@
+particion,sil_en_espacio_zscore,DB_en_espacio_zscore,sil_en_espacio_robusto,DB_en_espacio_robusto,pct_grupo_min,eta2_PURCHASES_TRX,eta2_CASH_ADVANCE_TRX
+z-score (final),0.236,1.569,0.186,1.861,14.648,0.707,0.352
+robusto,0.207,1.641,0.268,1.215,13.419,0.582,0.382

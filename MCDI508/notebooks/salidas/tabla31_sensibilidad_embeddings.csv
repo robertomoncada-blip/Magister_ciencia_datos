@@ -1,0 +1,14 @@
+tecnica,parametros,trustworthiness,continuity,solape_vecinos,rho_distancias,ARI_recluster,tiempo_s,solape_vecinos_entre_semillas,procrustes_entre_semillas
+t-SNE,perplexity=5,0.992,0.98,0.562,0.628,0.356,9.377,1.0,0.0
+t-SNE,perplexity=30,0.994,0.984,0.614,0.602,0.353,12.314,1.0,0.0
+t-SNE,perplexity=60,0.992,0.984,0.592,0.649,0.357,16.354,1.0,0.0
+t-SNE,perplexity=100,0.991,0.983,0.56,0.666,0.363,19.823,1.0,0.0
+t-SNE,"perplexity=30, init=random",0.994,0.983,0.614,0.594,0.394,11.334,0.926,0.005
+UMAP,"n_neighbors=5, min_dist=0.1",0.989,0.974,0.529,0.474,0.333,6.283,0.753,0.188
+UMAP,"n_neighbors=15, min_dist=0.0",0.988,0.983,0.511,0.536,0.327,4.703,0.75,0.023
+UMAP,"n_neighbors=15, min_dist=0.1",0.987,0.984,0.505,0.531,0.329,4.54,0.749,0.024
+UMAP,"n_neighbors=15, min_dist=0.5",0.979,0.987,0.456,0.569,0.36,4.445,0.699,0.036
+UMAP,"n_neighbors=50, min_dist=0.1",0.983,0.985,0.445,0.496,0.336,6.43,0.692,0.012
+UMAP,"n_neighbors=100, min_dist=0.1",0.979,0.985,0.424,0.508,0.348,7.676,0.66,0.013
+UMAP,"n_neighbors=15, min_dist=0.1, manhattan",0.982,0.982,0.454,0.575,0.327,4.486,0.72,0.026
+UMAP,"n_neighbors=15, min_dist=0.1, cosine",0.985,0.982,0.489,0.514,0.331,4.485,0.732,0.035

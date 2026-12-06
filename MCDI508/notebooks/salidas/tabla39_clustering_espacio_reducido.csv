@@ -1,0 +1,19 @@
+espacio,algoritmo,ARI_vs_final,ARI_vs_mismo_algoritmo_14D,silhouette_en_su_espacio,silhouette_en_original,muestra
+PCA 2D,k-Means,0.445,0.445,0.389,0.192,completa n = 8.950
+PCA 2D,Ward,0.379,0.368,0.337,0.174,completa n = 8.950
+PCA 2D,GMM esf.,0.638,0.481,0.382,0.212,completa n = 8.950
+PCA 5D,k-Means,0.955,0.955,0.298,0.235,completa n = 8.950
+PCA 5D,Ward,0.459,0.372,0.217,0.174,completa n = 8.950
+PCA 5D,GMM esf.,0.492,0.8,0.249,0.194,completa n = 8.950
+PCA 7D,k-Means,0.971,0.971,0.262,0.235,completa n = 8.950
+PCA 7D,Ward,0.494,0.45,0.192,0.175,completa n = 8.950
+PCA 7D,GMM esf.,0.513,0.853,0.218,0.195,completa n = 8.950
+t-SNE 2D,k-Means,0.366,0.366,0.443,0.165,completa n = 8.950
+t-SNE 2D,Ward,0.309,0.616,0.431,0.161,completa n = 8.950
+t-SNE 2D,GMM esf.,0.351,0.415,0.428,0.165,completa n = 8.950
+UMAP 2D,k-Means,0.405,0.405,0.65,0.189,completa n = 8.950
+UMAP 2D,Ward,0.373,0.412,0.64,0.19,completa n = 8.950
+UMAP 2D,GMM esf.,0.405,0.385,0.65,0.189,completa n = 8.950
+Original 14D,k-Means,1.0,1.0,0.236,0.236,completa n = 8.950
+Original 14D,Ward,0.351,1.0,0.177,0.177,completa n = 8.950
+Original 14D,GMM esf.,0.57,1.0,0.198,0.198,completa n = 8.950

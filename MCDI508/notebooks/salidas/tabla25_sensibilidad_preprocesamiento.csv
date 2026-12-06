@@ -1,0 +1,15 @@
+variante,n,p,silhouette_propia,davies_bouldin_propio,pct_grupo_min,estabilidad_ARI_sub,ARI_vs_base,eta2_PURCHASES_TRX,eta2_CASH_ADVANCE_TRX
+"Base: 14 vars, mediana, log + z",8950,14,0.236,1.569,14.648,0.986,1.0,0.707,0.352
+Imputar 0 si PAYMENTS = 0,8950,14,0.24,1.551,14.19,0.984,0.949,0.706,0.343
+Imputación kNN (10 vecinos),8950,14,0.239,1.547,14.257,0.988,0.975,0.706,0.348
+Sin log (solo z-score),8950,14,0.223,1.471,3.084,0.956,0.259,0.577,0.39
+Escalado robusto con log,8950,14,0.268,1.215,13.419,0.992,0.397,0.582,0.382
+Escalado robusto sin log,8950,14,0.454,1.063,0.257,0.666,0.023,0.208,0.005
+Yeo-Johnson + z,8950,14,0.253,1.535,18.503,0.982,0.556,0.73,0.421
+Cuantil normal + z,8950,14,0.268,1.581,21.039,0.997,0.325,0.57,0.687
+Recorte p1–p99,8950,14,0.236,1.571,14.939,0.989,0.987,0.705,0.354
+Con 4 indicadores de uso (ceros),8950,18,0.247,1.599,19.229,0.976,0.51,0.729,0.384
+17 vars (con TENURE y conteos)*,8950,17,0.217,1.688,17.553,0.983,0.852,0.725,0.448
+"12 vars (sin CREDIT_LIMIT, PRC_FULL)",8950,12,0.27,1.38,15.14,0.987,0.89,0.705,0.361
+Sin 2 % extremos (Isolation Forest),8771,14,0.236,1.576,14.662,0.983,0.958,0.708,0.371
+Solo TENURE = 12,7584,14,0.23,1.587,14.517,0.983,0.924,0.708,0.354

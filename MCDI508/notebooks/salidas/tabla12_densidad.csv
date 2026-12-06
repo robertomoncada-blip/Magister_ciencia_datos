@@ -1,0 +1,16 @@
+metodo,parametros,tiempo_s,n_clusters,pct_ruido,pct_mayor,pct_menor,silhouette_sin_ruido,davies_bouldin_sin_ruido
+DBSCAN,"min_samples=5, eps=1.25 (p80)",2.461,12,11.654,86.447,0.045,-0.132,0.978
+DBSCAN,"min_samples=5, eps=1.50 (p90)",2.838,10,5.128,92.603,0.045,0.082,0.93
+DBSCAN,"min_samples=5, eps=1.75 (p95)",3.436,8,2.223,96.056,0.067,0.086,0.965
+DBSCAN,"min_samples=15, eps=1.57 (p80)",3.008,4,7.609,90.659,0.279,0.196,0.951
+DBSCAN,"min_samples=15, eps=1.86 (p90)",3.696,2,3.397,95.642,0.961,0.308,0.936
+DBSCAN,"min_samples=15, eps=2.18 (p95)",4.392,1,1.084,98.916,98.916,,
+DBSCAN,"min_samples=30, eps=1.80 (p80)",3.568,3,6.279,92.804,0.346,0.276,0.789
+DBSCAN,"min_samples=30, eps=2.14 (p90)",4.273,2,2.324,96.782,0.894,0.306,0.921
+DBSCAN,"min_samples=30, eps=2.50 (p95)",5.078,2,0.961,98.838,0.201,0.17,1.098
+HDBSCAN,"min_cluster_size=50, min_samples=5",1.998,12,48.324,19.531,0.592,0.269,1.288
+HDBSCAN,"min_cluster_size=50, min_samples=15",2.328,2,8.469,90.804,0.726,0.323,0.867
+HDBSCAN,"min_cluster_size=150, min_samples=5",2.127,7,47.709,19.531,1.922,0.252,1.406
+HDBSCAN,"min_cluster_size=150, min_samples=15",2.199,4,64.983,17.341,4.022,0.383,1.121
+HDBSCAN,"min_cluster_size=400, min_samples=5",1.975,2,30.726,49.743,19.531,0.276,1.172
+HDBSCAN,"min_cluster_size=400, min_samples=15",2.216,3,61.855,17.341,4.603,0.341,1.104

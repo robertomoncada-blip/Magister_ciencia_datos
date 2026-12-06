@@ -1,0 +1,5 @@
+representacion,trustworthiness,continuity,solape_vecinos,rho_distancias,mismo_cluster_en_vecinos,silhouette_etiquetas,ARI_recluster,rho_distancias_entre_centroides,varianza_explicada_%,invertible,datos_nuevos,ejes_interpretables,silhouette_etiquetas_original,muestra
+PCA 2D,0.897,0.977,0.19,0.854,0.81,0.299,0.453,1.0,56.067,sí (aprox.),sí,sí,0.238,submuestra n = 2.500
+t-SNE,0.992,0.981,0.543,0.59,0.883,0.197,0.363,0.714,,no,no,no,0.238,submuestra n = 2.500
+UMAP,0.985,0.979,0.458,0.583,0.881,0.232,0.413,0.257,,aprox.,sí (aprox.),no,0.238,submuestra n = 2.500
+PCA 7D,0.999,0.999,0.767,0.991,0.901,0.265,0.951,1.0,90.355,sí (aprox.),sí,parcial,0.238,submuestra n = 2.500

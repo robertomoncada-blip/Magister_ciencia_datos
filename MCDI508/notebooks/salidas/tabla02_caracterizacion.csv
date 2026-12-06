@@ -1,0 +1,18 @@
+,descripción,tipo,escala,dtype,mínimo,mediana,media,máximo,asimetría,% ceros,% outliers (IQR),% faltantes
+BALANCE,Saldo disponible para compras,monto,razón,float64,0.0,873.39,1564.47,19043.14,2.39,0.89,7.77,0.0
+PURCHASES,Monto total de compras,monto,razón,float64,0.0,361.28,1003.2,49039.57,8.14,22.84,9.03,0.0
+ONEOFF_PURCHASES,Compras en un solo pago,monto,razón,float64,0.0,38.0,592.44,40761.25,10.05,48.07,11.32,0.0
+INSTALLMENTS_PURCHASES,Compras en cuotas,monto,razón,float64,0.0,89.0,411.07,22500.0,7.3,43.75,9.69,0.0
+CASH_ADVANCE,Avances en efectivo,monto,razón,float64,0.0,0.0,978.87,47137.21,5.17,51.71,11.51,0.0
+CREDIT_LIMIT,Límite de crédito,monto,razón,float64,50.0,3000.0,4494.45,30000.0,1.52,0.0,2.77,0.01
+PAYMENTS,Pagos realizados,monto,razón,float64,0.0,856.9,1733.14,50721.48,5.91,2.68,9.03,0.0
+MINIMUM_PAYMENTS,Pagos mínimos,monto,razón,float64,0.02,312.34,864.21,76406.21,13.62,0.0,9.4,3.5
+CASH_ADVANCE_TRX,N.º de avances,conteo,discreta,int64,0.0,0.0,3.25,123.0,5.72,51.71,8.98,0.0
+PURCHASES_TRX,N.º de compras,conteo,discreta,int64,0.0,7.0,14.71,358.0,4.63,22.84,8.56,0.0
+BALANCE_FREQUENCY,Frecuencia de actualización del saldo,proporción,"[0, 1]",float64,0.0,1.0,0.88,1.0,-2.02,0.89,16.68,0.0
+PURCHASES_FREQUENCY,Frecuencia de compra,proporción,"[0, 1]",float64,0.0,0.5,0.49,1.0,0.06,22.83,0.0,0.0
+ONEOFF_PURCHASES_FREQUENCY,Frecuencia de compra en un pago,proporción,"[0, 1]",float64,0.0,0.08,0.2,1.0,1.54,48.07,8.74,0.0
+PURCHASES_INSTALLMENTS_FREQUENCY,Frecuencia de compra en cuotas,proporción,"[0, 1]",float64,0.0,0.17,0.36,1.0,0.51,43.74,0.0,0.0
+CASH_ADVANCE_FREQUENCY,Frecuencia de avances,proporción,"[0, 1]*",float64,0.0,0.0,0.14,1.5,1.83,51.71,5.87,0.0
+PRC_FULL_PAYMENT,Proporción de pago total,proporción,"[0, 1]",float64,0.0,0.0,0.15,1.0,1.94,65.96,16.47,0.0
+TENURE,Antigüedad (meses),antigüedad,discreta 6–12,int64,6.0,12.0,11.52,12.0,-2.94,0.0,15.26,0.0

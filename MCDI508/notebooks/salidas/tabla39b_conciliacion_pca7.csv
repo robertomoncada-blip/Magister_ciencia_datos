@@ -1,0 +1,4 @@
+resultado,n_clientes,n_init,ARI_vs_final
+tabla32 (§7.1): k-Means re-ajustado en PCA 7D con la submuestra,2500,10,0.951
+tabla39 (§7.6): k-Means ajustado en PCA 7D con todos los clientes,8950,20,0.971
+"Control: ajuste con todos los clientes, ARI evaluado solo en la submuestra",2500,20,0.965

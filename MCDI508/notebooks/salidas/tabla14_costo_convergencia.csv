@@ -1,0 +1,12 @@
+alg,tiempo_medio_s,iter_max,sin_converger,ajustes
+GMM diag,1.25,38.0,0,11
+GMM full,3.22,43.0,0,11
+GMM spherical,0.5,24.0,0,11
+GMM tied,1.42,47.0,0,11
+Jer. average,4.55,,0,11
+Jer. average-cityblock,2.85,,0,11
+Jer. average-cosine,2.64,,0,11
+Jer. complete,4.07,,0,11
+Jer. single,0.96,,0,11
+Jer. ward,4.3,,0,11
+k-Means,0.29,51.0,0,11

@@ -1,0 +1,7 @@
+enlace,distancia,cofenetica,tiempo_s,tamanos_k,silhouette_k,davies_bouldin_k,ARI_vs_kmeans
+ward,euclidean,0.512,4.3,"[2835, 2688, 2067, 1360]",0.177,1.849,0.351
+average,euclidean,0.655,4.55,"[8687, 260, 2, 1]",0.152,1.108,0.015
+complete,euclidean,0.443,4.066,"[3906, 2001, 1748, 1295]",0.131,2.136,0.249
+single,euclidean,0.448,0.962,"[8947, 1, 1, 1]",0.188,0.583,0.0
+average,cityblock,0.6,2.85,"[4812, 4101, 33, 4]",0.146,1.542,0.282
+average,cosine,0.686,2.636,"[3165, 2715, 2297, 773]",0.217,1.724,0.622

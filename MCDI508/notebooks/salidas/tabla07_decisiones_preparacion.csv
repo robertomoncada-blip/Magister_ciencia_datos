@@ -1,0 +1,18 @@
+variable,uso,transformación
+BALANCE,clustering,imputación/recorte si aplica + log(1+x) + z-score
+PURCHASES,clustering,imputación/recorte si aplica + log(1+x) + z-score
+ONEOFF_PURCHASES,clustering,imputación/recorte si aplica + log(1+x) + z-score
+INSTALLMENTS_PURCHASES,clustering,imputación/recorte si aplica + log(1+x) + z-score
+CASH_ADVANCE,clustering,imputación/recorte si aplica + log(1+x) + z-score
+CREDIT_LIMIT,clustering,imputación/recorte si aplica + log(1+x) + z-score
+PAYMENTS,clustering,imputación/recorte si aplica + log(1+x) + z-score
+MINIMUM_PAYMENTS,clustering,imputación/recorte si aplica + log(1+x) + z-score
+CASH_ADVANCE_TRX,solo interpretación,no entra al modelo
+PURCHASES_TRX,solo interpretación,no entra al modelo
+BALANCE_FREQUENCY,clustering,z-score
+PURCHASES_FREQUENCY,clustering,z-score
+ONEOFF_PURCHASES_FREQUENCY,clustering,z-score
+PURCHASES_INSTALLMENTS_FREQUENCY,clustering,z-score
+CASH_ADVANCE_FREQUENCY,clustering,z-score
+PRC_FULL_PAYMENT,clustering,z-score
+TENURE,solo interpretación,no entra al modelo

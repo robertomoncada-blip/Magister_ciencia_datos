@@ -1,0 +1,16 @@
+,valor
+n_observaciones,8950.0
+n_variables_numericas,17.0
+CUST_ID_unicos,8950.0
+filas_duplicadas,0.0
+duplicadas_sin_CUST_ID,0.0
+faltantes_MINIMUM_PAYMENTS,313.0
+pct_faltantes_MINPAY_con_PAYMENTS_0,76.7
+faltantes_CREDIT_LIMIT,1.0
+CASH_ADVANCE_FREQUENCY_mayor_1,8.0
+PURCHASES_distinto_de_oneoff_mas_cuotas,19.0
+compras_positivas_con_0_transacciones,3.0
+avances_positivos_con_0_transacciones,0.0
+MINPAY_mayor_que_10x_saldo,312.0
+pct_TENURE_12,84.7
+clientes_sin_compras_ni_avances,1.0
