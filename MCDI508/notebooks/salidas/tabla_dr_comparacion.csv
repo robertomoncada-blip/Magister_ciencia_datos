@@ -1,0 +1,5 @@
+tecnica,trustworthiness,continuity,rho_distancias,sil_etiquetas_en_E,ARI_cluster_en_E,sil_etiquetas_en_original,invertible,transforma datos nuevos,tiempo_s
+PCA (2 comp.),0.897,0.977,0.854,0.299,0.453,0.238,sí,sí,
+t-SNE,0.992,0.981,0.59,0.197,0.363,0.238,no,no (transductivo),16.556
+UMAP,0.984,0.98,0.573,0.22,0.412,0.238,aprox.,sí (aprox.),43.357
+"PCA (7 comp., 90 %)",0.999,0.999,0.991,0.265,0.951,0.238,sí,sí,

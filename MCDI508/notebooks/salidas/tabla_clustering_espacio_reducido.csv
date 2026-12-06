@@ -1,0 +1,5 @@
+espacio,dimensiones,ARI_vs_original,silhouette_en_su_espacio,silhouette_etiquetas_originales_en_su_espacio
+PCA 2 comp.,2,0.445,0.389,0.293
+PCA 7 comp.,7,0.971,0.262,0.263
+UMAP 2D,2,0.404,0.654,0.216
+Original (14 vars),14,1.0,0.236,0.236
