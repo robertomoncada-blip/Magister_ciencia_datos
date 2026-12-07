@@ -220,3 +220,7 @@ __marimo__/
 
 .DS_Store
 
+
+# MCDI517: datos pesados (se regeneran con el notebook)
+MCDI517/notebooks/EGRESOS_2023.csv
+MCDI517/data/
