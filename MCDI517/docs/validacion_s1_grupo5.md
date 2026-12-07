@@ -1,6 +1,6 @@
 # Validación del notebook contra la rúbrica · MCDI517 Sumativa 1
 
-**Notebook revisado:** `MCDI517/notebooks/MCDI517_S1_GrupoX.ipynb` (commit `9e7b7d4`)
+**Notebook revisado:** `MCDI517/notebooks/MCDI517_S1_Grupo5.ipynb` (revisado en el commit `9e7b7d4`, cuando se llamaba `MCDI517_S1_GrupoX.ipynb`)
 **Rúbrica:** `MCDI517/rubricas/f1_s01_instructivo_sumativa1.pdf` (Fase 1, criterios C.1–C.12)
 **Fecha de revisión:** 07-12-2026
 
@@ -70,7 +70,7 @@ Observación: la carpeta limpia incluía los datos. Si el corrector recibe solo 
 
 | Regla | Estado | Detalle |
 |---|---|---|
-| F1 nombre `MCDI517_S1_Grupo<n>` | ❌ FALLA | `MCDI517_S1_GrupoX.ipynb`: falta el número de grupo (P1-5) |
+| F1 nombre `MCDI517_S1_Grupo<n>` | ✅ Resuelto | Era `MCDI517_S1_GrupoX.ipynb`; renombrado a `MCDI517_S1_Grupo5.ipynb` (P1-5) |
 | R1 orden de ejecución | ✅ OK | 1…32 |
 | R2 salidas guardadas | ✅ OK | — |
 | R3 sin errores guardados | ✅ OK | — |
@@ -111,7 +111,7 @@ Observación: la carpeta limpia incluía los datos. Si el corrector recibe solo 
 - *Problema:* el notebook espera el CSV de 278 MB y el Excel en su misma carpeta. Si la entrega incluye solo el `.ipynb`, falla en la celda 3 con `AssertionError`, y C.5 baja a Bueno («requiere intervención manual»).
 - *Qué hacer:* entregar un ZIP con el notebook y los dos archivos de datos, o agregar una celda que descargue el CSV desde la fuente oficial del DEIS. Indicar en el informe y en la primera celda qué archivos se necesitan y dónde van.
 
-**P1-5. Portada y nombre del archivo incompletos.**
+**P1-5. Portada y nombre del archivo incompletos.** ✅ **Resuelto el 07-12-2026:** notebook renombrado a `MCDI517_S1_Grupo5.ipynb`, con «Grupo: 5» e integrantes en la portada. Falta usar el mismo formato en el PDF (`MCDI517_S1_Grupo5.pdf`).
 - *Ubicación:* celda 0 («**Grupo:** X», «**Integrantes:** _(completar)_») y el nombre del archivo `MCDI517_S1_GrupoX.ipynb`.
 - *Qué hacer:* reemplazar X por el número del grupo en el nombre del notebook y del PDF (formato `MCDI517_S1_GrupoX`) y completar los integrantes.
 
@@ -140,7 +140,7 @@ Observación: la carpeta limpia incluía los datos. Si el corrector recibe solo 
 1. **Uso de IA:** si el docente acepta código generado con IA, y la redacción exacta de la declaración (P1-1).
 2. **Decisiones del encuadre:** variable objetivo, momento de la predicción (P1-2), tratamiento de duplicados (celda 21) y umbral de estada (365 días).
 3. **Fecha de entrega:** martes de la semana 2 a las 23:59, según la plataforma.
-4. **Número de grupo e integrantes.**
+4. ~~Número de grupo e integrantes.~~ Resuelto (Grupo 5).
 5. **Significado del `*`** en la fuente DEIS (P2-2).
 6. **Ejecución en el equipo de quien entrega**, con los datos en la misma carpeta.
 
