@@ -8,6 +8,20 @@
 
 ---
 
+## Revisión 3 — 08-12-2026 (descarga automática de los datos)
+
+**Run All en carpeta vacía: APROBADO.** Se copió **solo** `MCDI517_S1_Grupo5.ipynb` a una carpeta nueva y se ejecutó con kernel nuevo. La primera celda descargó el ZIP oficial del DEIS (unos 8 MB), extrajo `EGRESOS_2023.csv` y el diccionario (los dos son idénticos byte a byte a las copias locales, verificado con SHA-256), y el notebook terminó con 0 errores y en orden. Los resultados son idénticos a la revisión 2; solo cambian los tiempos de entrenamiento.
+
+| Punto | Estado | Cambio |
+|---|---|---|
+| P1-4 Reproducibilidad sin intervención manual | ✅ | Si faltan los datos, se descargan desde `https://repositoriodeis.minsal.cl/DatosAbiertos/EGRESOS/EGRESOS_2023.zip`. La entrega ya no depende de subir el CSV de 278 MB; basta con conexión a internet. |
+| Referencia DEIS | ✅ | URL exacta del conjunto de datos. |
+| Formato | ✅ | Saltos de línea en la portada, nivel del título de la declaración de IA y una referencia a «la celda siguiente». |
+| Coherencia | ✅ | La descripción del `DummyClassifier` ahora coincide con el código (solo la estrategia estratificada). |
+| Decisiones del grupo | ◐ | Hay una celda [BORRADOR] con recomendaciones para 8 decisiones. Las 7 primeras coinciden con los valores actuales del código; la 8 (descarga) quedó aplicada. La justificación sigue siendo del grupo. |
+
+---
+
 ## Revisión 2 — 08-12-2026 (autocontención, coherencia y referencias)
 
 **Run All:** APROBADO. El notebook se volvió a ejecutar completo con kernel nuevo: 0 errores, `execution_count` 1…33 en orden, todas las celdas comentadas. Las cifras principales no cambian (1.484.159 filas finales, 2,375 % de mortalidad).
