@@ -8,6 +8,29 @@
 
 ---
 
+## Revisión 2 — 08-12-2026 (autocontención, coherencia y referencias)
+
+**Run All:** APROBADO. El notebook se volvió a ejecutar completo con kernel nuevo: 0 errores, `execution_count` 1…33 en orden, todas las celdas comentadas. Las cifras principales no cambian (1.484.159 filas finales, 2,375 % de mortalidad).
+
+| Punto | Estado | Cambio |
+|---|---|---|
+| Autocontención | ✅ | La portada incluye «Requisitos para ejecutar» (archivos, Python, librerías, salidas y tiempo, unos 10 min). La primera celda verifica que estén los dos archivos de datos e imprime las versiones (Python 3.12.10, pandas 3.0.6, scikit-learn 1.9.1, entre otras). |
+| P1-2 Momento de la predicción | ◐ | La sección 6 ya no afirma que el modelo predice «al momento del ingreso»: dice que `DIAG1` se registra al egreso y remite a la sección 10.1. **La decisión sigue siendo del grupo.** |
+| P1-4 Datos junto al notebook | ◐ | Si faltan archivos, el error dice cuáles y dónde ponerlos. Sigue siendo necesario entregarlos en el ZIP. |
+| P2-1 Indicador de duplicados | ✅ | Ahora es **informativo** y queda fuera del conteo: **17/17 evaluables + 1 informativo** (antes 18/18). |
+| P2-2 Significado del `*` | ◐ | La sección 3 lo presenta como **supuesto** (el diccionario no lo explica). La mención a pacientes psiquiátricos crónicos se reemplazó por la evidencia de la sección 7.4. Falta confirmarlo con el DEIS. |
+| P2-3 Métrica de selección | ◐ | La sección 10 propone PR-AUC como métrica de selección y deja las demás como complementarias. El grupo debe confirmarla. |
+| 5.3 «unos pocos días» | ✅ | Ahora es una cifra calculada: el límite de Tukey en escala original es 13,5 días y marcaría como anómalo al 9,58 % de los egresos. En escala log es 88,2 días. |
+| P3-1 Rutas absolutas | ✅ | Las salidas imprimen solo nombres de archivo o rutas relativas. |
+| P3-5 Comentarios en el código | ✅ | Todas las celdas de código tienen comentarios. |
+| P3-4 / C.10 Referencias | ✅ en el notebook | Se agregó la sección 12 con 10 referencias APA 7. Las 10 tienen cita en el texto (Tukey, Cramér, Kaufman et al., Breiman, Ke et al., Pedregosa et al., Saito y Rehmsmeier, McKinney, OPS y DEIS) y todas las citas tienen referencia. C.10 se evalúa en el informe PDF, que debe incluir las suyas. |
+
+**Para verificar:** la referencia de la CIE-10 (OPS, 2008; Publicación Científica N.º 554) corresponde a la reimpresión de la edición en español; confirmen el año de la edición que consulten. La URL del DEIS apunta al portal general: si descargaron los datos desde una página específica, usen esa URL.
+
+**Sin cambios (siguen pendientes):** P1-1 (uso de IA, consultar al docente), P1-3 (informe PDF), la interpretación de los recuadros «A completar» y las decisiones del grupo. El grupo eliminó el recuadro general «A completar» del inicio del notebook.
+
+---
+
 ## Revisión 1 — 07-12-2026
 
 ### 1. Resumen
