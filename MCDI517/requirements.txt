@@ -1,9 +1,7 @@
-pandas>=3.0
-numpy>=2.0
+pandas>=2.2
+numpy>=1.26
 matplotlib>=3.10
-seaborn>=0.13
-scipy>=1.17
-statsmodels>=0.15
-jupyterlab>=4.5
-scikit-learn>=1.9
+scipy>=1.11
+scikit-learn>=1.6
 openpyxl>=3.1
+jupyter>=1.0
