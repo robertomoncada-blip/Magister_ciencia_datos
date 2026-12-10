@@ -2,9 +2,71 @@
 
 **Notebook revisado:** `MCDI517/notebooks/MCDI517_S1_Grupo5.ipynb` (revisado en el commit `9e7b7d4`, cuando se llamaba `MCDI517_S1_GrupoX.ipynb`)
 **Rúbrica:** `MCDI517/rubricas/f1_s01_instructivo_sumativa1.pdf` (Fase 1, criterios C.1–C.12)
-**Fecha de revisión:** 07-12-2026 (revisiones 1–3) · 09-12-2026 (revisión 4, commit `0f135e4`; revisión 5, sobre `e957927` y el informe editado por el grupo)
+**Fecha de revisión:** 07-12-2026 (revisiones 1–3) · 09-12-2026 (revisión 4, commit `0f135e4`; revisión 5, sobre `e957927` y el informe editado por el grupo; revisión 6, sobre `1dc8fac`)
 
 > Los niveles de esta revisión son **estimaciones** para orientar al grupo. No son una calificación. Cada nivel se apoya en evidencia citada del notebook o de sus salidas; donde no hay evidencia se indica «sin evidencia».
+
+---
+
+## Revisión 6 — 09-12-2026 (estado actual, commit `1dc8fac`)
+
+### 6.1 Resumen
+
+**Run All: APROBADO.** Estimación: **Excelente en C.1–C.11**; C.12 no se puede verificar. Quedan dos puntos antes de entregar: la **extensión del informe** (nuevo) y la **declaración de uso de IA**.
+
+### 6.2 Run All
+
+Se copió solo el `.ipynb` a una carpeta vacía y se ejecutó con kernel real: descargó los datos de 2023 y 2024 desde el DEIS y terminó sin errores en 569 s. La única salida distinta de la guardada es el mensaje de descarga (celda 7).
+
+| Condición | Estado |
+|---|---|
+| Ejecución limpia | ✅ |
+| Orden y estado guardado | ✅ `execution_count` 1…27, sin errores guardados |
+| Portabilidad | ✅ rutas relativas, semilla fija |
+| Consistencia | ✅ salidas iguales; 29 de 29 indicadores |
+| Dependencias | ✅ |
+
+Verificaciones automáticas: solo los dos falsos positivos conocidos (R2 en la celda 5, T1 en la celda 11).
+
+### 6.3 Cumplimiento por criterio (estimación, no calificación)
+
+| Criterio | Nivel estimado | Dónde está la evidencia | Pendiente |
+|---|---|---|---|
+| C.1 Objetivo y viabilidad | Excelente (9) | §1.1–1.2; Tabla 1 | — |
+| C.2 Stakeholders | Excelente (9) | §1.3; Tabla 2 | — |
+| C.3 Requisitos | Excelente (9) | §1.4; Tabla 3 | — |
+| C.4 Planificación del modelamiento | Excelente (9) | §9 / §3; Tablas 8 y 9 | — |
+| C.5 Implementación | Excelente (9) | Celdas 7–30; ejecución limpia | — |
+| C.6 Justificación | Excelente (9) | §6.2; Tabla 5 | — |
+| C.7 EDA | Excelente (9) | §7 / §2.4; Figuras 1–4, Tabla 6 | — |
+| C.8 Integridad | Excelente (9) | Celdas 55–56; Tabla 7 | — |
+| C.9 Ortografía | Excelente (3) | Informe | — |
+| C.10 APA | Excelente (3) | 17 referencias, iguales en notebook e informe | — |
+| C.11 Estructura | Excelente (3) | Portada, índice, introducción, desarrollo, conclusiones, referencias, anexo | — |
+| C.12 Plazo | No verificable | — | Confirmar fecha |
+
+La extensión y la declaración de IA no son criterios C.1–C.12, pero son exigencias del instructivo.
+
+### 6.4 Correcciones priorizadas
+
+**P1-3 (nuevo). El informe excede la extensión máxima.** Se exportó una copia temporal a PDF con Word: **17 páginas**, con el anexo en la 17. Sin el anexo son **16**, y el instructivo pide «máxima de 15 páginas (sin contabilizar el anexo de código)». Sin contar además portada e índice serían 14, pero el instructivo solo excluye el anexo.
+- La página 16 contiene solo el final de la declaración de IA (revisión del equipo y tabla, unas 19 líneas).
+- *Qué hacer:* recuperar esa página, por ejemplo reduciendo un poco el tamaño de las figuras 1 a 4 o acortando la declaración. Verificar con una nueva exportación.
+
+**P1-1 (sigue abierto). Declaración de uso de IA** (ver revisión 5):
+- las interpretaciones y conclusiones se declaran hechas «de manera independiente», pero provienen del borrador hecho con IA y de ediciones de estas sesiones;
+- solo nombra Claude Sonnet 5.5; también se usó Claude Opus 5.5;
+- «Partes en que se utilizó» repite la frase de «Finalidad»;
+- no cita la autorización del docente, si existe.
+
+**P1-2 (sigue abierto).** Falta entregar el PDF `MCDI517_S1_Grupo5.pdf`. El índice automático se actualiza correctamente.
+
+### 6.5 Pendientes del grupo
+
+1. Reducir el informe a 15 páginas sin el anexo.
+2. Dejar la declaración de IA fiel a lo ocurrido.
+3. Exportar a PDF (aceptar «Actualizar campos» o actualizar el índice).
+4. Confirmar la fecha: la portada dice 13/12/2026 (domingo) y el instructivo, martes de la semana 2 a las 23:59.
 
 ---
 
