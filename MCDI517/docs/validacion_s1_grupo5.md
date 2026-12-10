@@ -2,9 +2,64 @@
 
 **Notebook revisado:** `MCDI517/notebooks/MCDI517_S1_Grupo5.ipynb` (revisado en el commit `9e7b7d4`, cuando se llamaba `MCDI517_S1_GrupoX.ipynb`)
 **Rúbrica:** `MCDI517/rubricas/f1_s01_instructivo_sumativa1.pdf` (Fase 1, criterios C.1–C.12)
-**Fecha de revisión:** 07-12-2026 (revisiones 1–3) · 09-12-2026 (revisión 4, commit `0f135e4`)
+**Fecha de revisión:** 07-12-2026 (revisiones 1–3) · 09-12-2026 (revisión 4, commit `0f135e4`; revisión 5, sobre `e957927` y el informe editado por el grupo)
 
 > Los niveles de esta revisión son **estimaciones** para orientar al grupo. No son una calificación. Cada nivel se apoya en evidencia citada del notebook o de sus salidas; donde no hay evidencia se indica «sin evidencia».
+
+---
+
+## Revisión 5 — 09-12-2026 (estado antes de la entrega)
+
+### 5.1 Resumen
+
+**Run All: APROBADO.** El notebook es idéntico al ejecutado en el commit `e957927` (kernel real, carpeta limpia, 0 errores, 688 s, `execution_count` 1…27), por lo que no hizo falta volver a ejecutarlo. Las verificaciones deterministas dan el mismo resultado: solo quedan los dos falsos positivos conocidos (R2 en la celda 5, que solo define `guardar()`, y T1 en la celda 11, que cita a propósito el carácter «�»).
+
+**Cumplimiento de la rúbrica:** se mantiene el nivel estimado Excelente en C.1–C.11; C.12 sigue sin poder verificarse. Todos los hallazgos P2 y P3 de la revisión 4 están resueltos, salvo P2-3 (el *n* = 45), que es una decisión de contenido del grupo.
+
+**Hallazgo principal: la nueva «Declaración de uso de IA» del informe no coincide con el historial del trabajo** (P1-1, abajo). Es el único punto que puede afectar la evaluación completa.
+
+### 5.2 Cambios del grupo en el informe desde la revisión 4
+
+| Cambio | Evaluación |
+|---|---|
+| Estilos de título renombrados por Word en español (`Heading1/2` → `Título 1/2`) | ✅ Sin efecto: siguen en Arial 14 y 12 con interlineado 1,5; el texto normal sigue en Arial 12 con 1,5 |
+| Nueva «Declaración de uso de IA», con finalidad, partes, revisión del equipo y una tabla de contribuciones | ⚠️ Ver P1-1 y P3-6 |
+| El título «Anexo. Código fuente» perdió el estilo `Título 1` | ⚠️ Ver P3-6 |
+
+**Correcciones ortográficas aplicadas** (solo mayúsculas, en la declaración): «Finalidad: Apoyo» → «apoyo»; «Partes en que se utilizó: Colaboración» → «colaboración»; «Sección 1», «(Secciones 2 a 6…», «(Sección 7…», «Sección 9» → minúscula después de dos puntos o paréntesis; «formato y Entrega» → «entrega».
+
+### 5.3 Correcciones priorizadas
+
+**P1-1 (actualizado). La declaración de IA no describe con exactitud el uso que consta en el historial.**
+- *Qué dice ahora:* «Finalidad: apoyo en la revisión, corrección y ajuste del código Python»; «Partes: … revisión del formato del informe, organización y consolidación final del notebook, revisión ortográfica y de redacción…»; «desarrollamos de manera independiente las interpretaciones y conclusiones del análisis».
+- *Qué consta en el historial:*
+  1. La versión anterior de la misma declaración (commit `e957927`) decía que Claude se usó para «generar y ejecutar el código, analizar sus resultados, redactar borradores…» y en «el notebook completo (código, gráficos y textos) y el borrador de todas las secciones de este informe».
+  2. Los textos de interpretación y de conclusiones del notebook y del informe son los mismos del commit `0f135e4`. Desde entonces solo cambiaron por ediciones que hizo Claude en esta sesión: 47,1 %, las citas APA en el notebook, la redacción de P2-2 y P3 y la Tabla 9.
+  3. En esta sesión, Claude (modelo **Claude Opus 5.5**, en Claude Code) validó el notebook contra la rúbrica, lo ejecutó, verificó cifras y referencias, y editó código y texto del notebook y del informe. La declaración solo nombra a «Claude Sonnet 5.5».
+- *Riesgo:* el instructivo prohíbe usar la IA «para producir respuestas completas ni redactar el informe» y exige declarar «herramienta, finalidad y partes en que se utilizó». Una declaración que describe menos uso del que hubo es un problema de integridad académica, más grave que el uso mismo.
+- *Qué hacer:*
+  - Que la declaración describa lo que realmente ocurrió y nombre todos los modelos usados.
+  - Si el docente autorizó en el foro un borrador hecho con IA, citar esa autorización.
+  - Si el grupo reescribió con sus palabras algunas interpretaciones o conclusiones, decir cuáles. Hoy esos textos son idénticos a los del borrador.
+  - Ante cualquier duda, consultar al docente antes de entregar.
+  - La redacción de la declaración le corresponde al grupo.
+- *Sobre la tabla de contribuciones:* asigna a cada integrante un **área** (A a D), pero el campo pide «qué revisó, verificó y modificó cada integrante». La frase «Revisión cruzada: cada integrante lee además el área de otro (A↔D, B↔C). Así cada sección tiene dos lectores y la declaración queda más sólida» reproduce una sugerencia de planificación de esta sesión y se lee como un plan, no como lo que se hizo. Conviene reemplazarla por lo que cada uno efectivamente verificó.
+
+**P1-2 (sin cambios).** El informe sigue en `.docx`. Hay que exportarlo a PDF y contar las páginas: la declaración creció unas 12 líneas y una tabla, y el cuerpo ya estaba en el límite de 15 páginas sin el anexo.
+
+**P3-6 (nuevo, formato).** Tres ajustes de forma en el informe:
+- *Título del anexo:* «Anexo. Código fuente» quedó como texto normal. Hay que volver a aplicarle el estilo `Título 1` para que se vea como el resto de las secciones.
+- *Índice:* es texto fijo, no un campo de Word, así que no se actualiza solo. Hay que revisar a mano sus números de página después de exportar.
+- *Tabla de contribuciones:*
+  - los nombres están incompletos («Nicolás Soletic», «Arturo Knopke»), mientras que la portada usa los nombres completos;
+  - la puntuación de las filas no es uniforme: las filas B y C tienen paréntesis y punto final, y las filas A y D no.
+
+### 5.4 Pendientes que solo el grupo puede confirmar
+
+1. **Declaración de IA exacta**, con la autorización del foro si existe (P1-1).
+2. **Exportar a PDF**, revisar la extensión y actualizar a mano el índice (P1-2, P3-6).
+3. **Fecha de entrega:** la portada dice 13/12/2026 (domingo); el instructivo, martes de la semana 2 a las 23:59.
+4. **P2-3:** decidir si se indica el *n* = 45 de los «17,2 días».
 
 ---
 
