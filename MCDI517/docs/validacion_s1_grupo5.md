@@ -47,7 +47,7 @@
 
 **P1-2 (sin cambios).** El informe sigue en `.docx`. Hay que exportarlo a PDF y contar las páginas: la declaración creció unas 12 líneas y una tabla, y el cuerpo ya estaba en el límite de 15 páginas sin el anexo.
 
-**P3-6 (nuevo, formato).** Tres ajustes de forma en el informe:
+**P3-6 (nuevo, formato).** ✅ **Resuelto el 09-12-2026:** el título del anexo volvió a `Título 1` con salto de página; el índice es ahora un campo de Word (aceptar «Actualizar campos» al abrir y revisar los números antes de exportar); la tabla tiene los nombres completos y puntuación uniforme. Hallazgo original, tres ajustes de forma en el informe:
 - *Título del anexo:* «Anexo. Código fuente» quedó como texto normal. Hay que volver a aplicarle el estilo `Título 1` para que se vea como el resto de las secciones.
 - *Índice:* es texto fijo, no un campo de Word, así que no se actualiza solo. Hay que revisar a mano sus números de página después de exportar.
 - *Tabla de contribuciones:*
@@ -59,7 +59,8 @@
 1. **Declaración de IA exacta**, con la autorización del foro si existe (P1-1).
 2. **Exportar a PDF**, revisar la extensión y actualizar a mano el índice (P1-2, P3-6).
 3. **Fecha de entrega:** la portada dice 13/12/2026 (domingo); el instructivo, martes de la semana 2 a las 23:59.
-4. **P2-3:** decidir si se indica el *n* = 45 de los «17,2 días».
+4. ~~**P2-3.**~~ ✅ Resuelto: se indica «solo 45 egresos, por lo que la cifra es inestable» en la celda 47 y en §2.4 del informe.
+5. **Redacción de la declaración de IA:** «donde leemos y validación cada sección» → «donde leemos y validamos cada sección».
 
 ---
 
