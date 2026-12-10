@@ -59,7 +59,7 @@
 
 #### P2 — Precisión de la evidencia
 
-**P2-1. «50 % de los egresos fuera del SNSS» (notebook, celda 47; informe, §2.4 «Interacciones y colinealidad»).** El valor recalculado es **47,1 %** fuera del SNSS (y 5,5 % dentro, que el texto redondea bien a 6 %). Lo correcto es «47 %» o «casi la mitad».
+**P2-1. «50 % de los egresos fuera del SNSS» (notebook, celda 47; informe, §2.4 «Interacciones y colinealidad»).** ✅ **Resuelto el 09-12-2026:** ahora dice «47,1 %» en el notebook y en el informe. El valor «6 %» dentro del SNSS (5,5 % recalculado) no cambió.
 
 **P2-2. El indicador de unicidad se cumple por construcción (celda 55, indicador 2).** «Filas duplicadas = 0» siempre se cumple después del `groupby` de la celda 30. Para que tenga contenido, conviene mostrar también el valor de partida (73.915 repeticiones, el 25,2 % de los 293.337 egresos) y que la suma de pesos lo conserva, que ya se mide en el indicador de conservación.
 
