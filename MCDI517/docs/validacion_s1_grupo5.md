@@ -61,17 +61,17 @@
 
 **P2-1. «50 % de los egresos fuera del SNSS» (notebook, celda 47; informe, §2.4 «Interacciones y colinealidad»).** ✅ **Resuelto el 09-12-2026:** ahora dice «47,1 %» en el notebook y en el informe. El valor «6 %» dentro del SNSS (5,5 % recalculado) no cambió.
 
-**P2-2. El indicador de unicidad se cumple por construcción (celda 55, indicador 2).** «Filas duplicadas = 0» siempre se cumple después del `groupby` de la celda 30. Para que tenga contenido, conviene mostrar también el valor de partida (73.915 repeticiones, el 25,2 % de los 293.337 egresos) y que la suma de pesos lo conserva, que ya se mide en el indicador de conservación.
+**P2-2. El indicador de unicidad se cumple por construcción (celda 55, indicador 2).** ✅ **Resuelto el 09-12-2026:** el indicador ahora muestra el problema de partida y verifica que cada repetición quedó en el peso («Duplicadas tras agregar; repeticiones en n_episodios»: valor «0; 73.915», umbral «0; 73.915 (25.2 %)»). Siguen siendo 29 indicadores. También se actualizaron la conclusión §8.1, la Tabla 7 y el párrafo que la sigue en el informe. «Filas duplicadas = 0» siempre se cumple después del `groupby` de la celda 30. Para que tenga contenido, conviene mostrar también el valor de partida (73.915 repeticiones, el 25,2 % de los 293.337 egresos) y que la suma de pesos lo conserva, que ya se mide en el indicador de conservación.
 
 **P2-3. Una cifra que descansa en pocos casos (celda 47; informe, «Interacciones»).** Los «17,2 días» de los menores de un año en «otras de vías altas» corresponden a **45 egresos** (el mínimo es 30). Conviene indicar el *n* para que no se lea como un patrón robusto.
 
 #### P3 — Ajustes menores
 
 - **P3-1.** ✅ **Resuelto el 09-12-2026 (ver §4.6).** La lista de referencias **del notebook** (celda 64) no coincide con la del informe: no está en orden alfabético (Ley 19.628 aparece después de la 21.855), no incluye a Tukey, Kruskal y Wallis, Cramér, Breiman, Friedman, Hoerl y Kennard, Koenker y Bassett ni Willmott y Matsuura, y tiene referencias sin cita en el texto del notebook (Pedregosa et al., Maidana y Ruete). C.10 se evalúa en el informe, pero conviene copiar en el notebook la lista del informe.
-- **P3-2.** 15 celdas de código no tienen comentarios `#` (celdas 7, 10, 15, 17, 21, 22, 30, 31, 34, 37, 46, 52, 55, 58 y 62). La rúbrica no lo exige, pero ayuda a seguir el código.
-- **P3-3.** El tope P99,5 (68 días) y los volúmenes `log_vol_*` se calculan con todo 2023, incluidos los pliegues de validación. No afecta la prueba en 2024 ni usa el objetivo para predecir, pero la frase del informe «se ajustan solo con los datos de entrenamiento de cada pliegue» se refiere solo a la codificación y el escalado: conviene no extenderla al tope.
-- **P3-4.** Redacción del informe: «puntos naranjos» (nota de la Figura 3) debería decir «puntos naranja» o «anaranjados»; «a lo sumo 2 %» corresponde a 2,05 % (3,997 → 3,915), por lo que es más exacto escribir «cerca de 2 %».
-- **P3-5.** La celda 5 importa `re` sin usarlo, y el comentario de la celda 59 menciona «avisos de BLAS en macOS». Ambos son inocuos.
+- **P3-2.** ✅ **Resuelto:** se agregó un comentario inicial a las 14 celdas que no tenían. Antes: 15 celdas de código no tenían comentarios `#` (celdas 7, 10, 15, 17, 21, 22, 30, 31, 34, 37, 46, 52, 55, 58 y 62). La rúbrica no lo exige, pero ayuda a seguir el código.
+- **P3-3.** ✅ **Resuelto:** se precisó en §9.2 del notebook y en §3.2 del informe. Antes: el tope P99,5 (68 días) y los volúmenes `log_vol_*` se calculan con todo 2023, incluidos los pliegues de validación. No afecta la prueba en 2024 ni usa el objetivo para predecir, pero la frase del informe «se ajustan solo con los datos de entrenamiento de cada pliegue» se refiere solo a la codificación y el escalado: conviene no extenderla al tope.
+- **P3-4.** ✅ **Resuelto** en el informe y en la celda 60. Antes: «puntos naranjos» (nota de la Figura 3) debería decir «puntos naranja» o «anaranjados»; «a lo sumo 2 %» corresponde a 2,05 % (3,997 → 3,915), por lo que es más exacto escribir «cerca de 2 %».
+- **P3-5.** ✅ **Resuelto:** se quitó el `import re` y se generalizó el comentario de BLAS; la celda 62 imprime las rutas con «/» en cualquier sistema. Antes: la celda 5 importaba `re` sin usarlo, y el comentario de la celda 59 menciona «avisos de BLAS en macOS». Ambos son inocuos.
 
 ### 4.6 Referencias: verificación y alineación notebook–informe (09-12-2026)
 
@@ -92,6 +92,8 @@
   - §9.3 (Willmott y Matsuura, 2005; Koenker y Bassett, 1978);
   - prueba de funcionamiento (Pedregosa et al., 2011).
 - Resultado: 17 de 17 referencias citadas y todas las citas con su referencia.
+
+**Re-ejecución (09-12-2026, después de P2-2 y P3):** kernel real, carpeta limpia, 0 errores en 688 s; `execution_count` 1…27. Las salidas son iguales a las anteriores salvo el nuevo indicador de unicidad y la fila de Random Forest de la celda 59 (Windows frente a macOS): RMSE 11,045, R² 0,060 y **24,541 %** subestimados. Ese valor redondea a 24,5 %; la Tabla 9 del informe se actualizó de 24,6 % a 24,5 %.
 
 ### 4.5 Pendientes que solo el grupo puede confirmar
 
