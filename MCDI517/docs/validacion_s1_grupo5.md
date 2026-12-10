@@ -29,7 +29,7 @@
 | C.7 EDA | 9 | Excelente | Distribuciones (celdas 34 y 37), atípicos por grupo y edad (celda 40), Kruskal-Wallis con ε², Spearman y V de Cramér (celdas 45–46), interacción (celda 44), estabilidad con PSI (celda 49); interpretación en el notebook y en §2.4 del informe. | Ajustar una cifra (P2-1). |
 | C.8 Integridad | 9 | Excelente | Celda 55: 29 indicadores en 9 dimensiones con umbral, «Indicadores cumplidos: 29 de 29»; §8.1 y §2.5 del informe concluyen la aptitud indicador por indicador. | P2-2 (la unicidad se cumple por construcción). |
 | C.9 Ortografía | 3 | Excelente (estimado) | Informe con redacción académica y sin errores evidentes en la lectura completa. | Detalles en P3-4. |
-| C.10 APA | 3 | Excelente (estimado) | Informe: 17 referencias en orden alfabético, todas citadas en el texto y todas las citas con referencia; títulos en cursiva; DOI cuando existe. | Verificar Torres et al. (2025) y la Ley 21.855 (§4.5). |
+| C.10 APA | 3 | Excelente (estimado) | Informe: 17 referencias en orden alfabético, todas citadas en el texto y todas las citas con referencia; títulos en cursiva; DOI cuando existe. Datos verificados el 09-12-2026 contra Crossref y la BCN (§4.6). | Ninguna. |
 | C.11 Estructura | 3 | Excelente | Portada, índice, introducción, secciones 1–3 con título, conclusiones, referencias, declaración de IA y anexo de código. | Exportar a PDF (P1-2). |
 | C.12 Plazo | 3 | No verificable | La portada dice «Fecha: 13/12/2026», que es **domingo**; el instructivo fija el plazo el **martes de la semana 2 a las 23:59**. | Confirmar la fecha en la plataforma (§4.5). |
 
@@ -67,18 +67,38 @@
 
 #### P3 — Ajustes menores
 
-- **P3-1.** La lista de referencias **del notebook** (celda 64) no coincide con la del informe: no está en orden alfabético (Ley 19.628 aparece después de la 21.855), no incluye a Tukey, Kruskal y Wallis, Cramér, Breiman, Friedman, Hoerl y Kennard, Koenker y Bassett ni Willmott y Matsuura, y tiene referencias sin cita en el texto del notebook (Pedregosa et al., Maidana y Ruete). C.10 se evalúa en el informe, pero conviene copiar en el notebook la lista del informe.
+- **P3-1.** ✅ **Resuelto el 09-12-2026 (ver §4.6).** La lista de referencias **del notebook** (celda 64) no coincide con la del informe: no está en orden alfabético (Ley 19.628 aparece después de la 21.855), no incluye a Tukey, Kruskal y Wallis, Cramér, Breiman, Friedman, Hoerl y Kennard, Koenker y Bassett ni Willmott y Matsuura, y tiene referencias sin cita en el texto del notebook (Pedregosa et al., Maidana y Ruete). C.10 se evalúa en el informe, pero conviene copiar en el notebook la lista del informe.
 - **P3-2.** 15 celdas de código no tienen comentarios `#` (celdas 7, 10, 15, 17, 21, 22, 30, 31, 34, 37, 46, 52, 55, 58 y 62). La rúbrica no lo exige, pero ayuda a seguir el código.
 - **P3-3.** El tope P99,5 (68 días) y los volúmenes `log_vol_*` se calculan con todo 2023, incluidos los pliegues de validación. No afecta la prueba en 2024 ni usa el objetivo para predecir, pero la frase del informe «se ajustan solo con los datos de entrenamiento de cada pliegue» se refiere solo a la codificación y el escalado: conviene no extenderla al tope.
 - **P3-4.** Redacción del informe: «puntos naranjos» (nota de la Figura 3) debería decir «puntos naranja» o «anaranjados»; «a lo sumo 2 %» corresponde a 2,05 % (3,997 → 3,915), por lo que es más exacto escribir «cerca de 2 %».
 - **P3-5.** La celda 5 importa `re` sin usarlo, y el comentario de la celda 59 menciona «avisos de BLAS en macOS». Ambos son inocuos.
 
+### 4.6 Referencias: verificación y alineación notebook–informe (09-12-2026)
+
+**Verificación de las 17 referencias del informe:**
+- *Artículos:* los datos de Torres et al. (2025; 25[11], 1189–1198), Breiman (2001), Friedman (2001), Hoerl y Kennard (1970), Koenker y Bassett (1978) y Willmott y Matsuura (2005) coinciden con Crossref. En Kruskal y Wallis (1952), Crossref no respondió (límite de consultas); los datos coinciden con la referencia conocida.
+- *Leyes:* las cuatro coinciden con la BCN en número, título y fecha de publicación: 19.628 (28-08-1999), 20.584 (24-04-2012), 21.719 (13-12-2024) y 21.855 (23-11-2026). La Ley 21.855 reemplaza en el artículo primero transitorio de la Ley 21.719 la vigencia («día primero del mes vigésimo cuarto…») por el **15 de octubre de 2027**, lo que confirma lo que dice RN1.
+- *Sin cambios en el informe.* Detalle opcional: APA 7 sugiere nombrar el modelo de IA como *Claude* (versión Sonnet 5.5).
+
+**Cambios en el notebook** (solo celdas de texto; código y salidas intactos):
+- La celda de referencias (64) ahora tiene **las mismas 17 referencias del informe**, con el mismo texto y el mismo orden; se verificó por comparación automática.
+- Se agregaron citas donde el notebook ya nombraba el método o la fuente, para que cada referencia tenga su cita:
+  - portada (Anthropic, 2026), con remisión a la declaración de IA del informe;
+  - RN1 y RN3 (leyes, con su año);
+  - §2.1 (DEIS, s. f.; Maidana y Ruete, 2026);
+  - §5.4 (Tukey, 1977);
+  - §7.4, una línea de métodos (Kruskal y Wallis, 1952; Cramér, 1946);
+  - §9.1 (Hoerl y Kennard, 1970; Breiman, 2001; Friedman, 2001);
+  - §9.3 (Willmott y Matsuura, 2005; Koenker y Bassett, 1978);
+  - prueba de funcionamiento (Pedregosa et al., 2011).
+- Resultado: 17 de 17 referencias citadas y todas las citas con su referencia.
+
 ### 4.5 Pendientes que solo el grupo puede confirmar
 
 1. **Autorización del docente para usar IA** y redacción final de la declaración (P1-1).
 2. **Fecha de entrega:** la portada dice 13/12/2026 (domingo); el instructivo, martes de la semana 2 a las 23:59. Verificar en la plataforma.
-3. **Hechos legales de RN1:** que la Ley 21.855 (23-11-2026) posterga la vigencia de la Ley 21.719 al 15-10-2027. No se pudo verificar en esta revisión; confirmarlo en la BCN.
-4. **Referencia de Torres et al. (2025):** confirmar volumen, número y páginas con el DOI.
+3. ~~**Hechos legales de RN1.**~~ ✅ Verificado en la BCN (§4.6).
+4. ~~**Referencia de Torres et al. (2025).**~~ ✅ Verificada en Crossref (§4.6).
 5. **Extensión del PDF** (P1-2) y **ejecución en el equipo de quien entrega**, con conexión a internet o con las carpetas `EGRESOS_2023/` y `EGRESOS_2024/` junto al notebook.
 
 ---
