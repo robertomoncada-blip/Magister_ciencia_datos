@@ -2,9 +2,84 @@
 
 **Notebook revisado:** `MCDI517/notebooks/MCDI517_S1_Grupo5.ipynb` (revisado en el commit `9e7b7d4`, cuando se llamaba `MCDI517_S1_GrupoX.ipynb`)
 **Rúbrica:** `MCDI517/rubricas/f1_s01_instructivo_sumativa1.pdf` (Fase 1, criterios C.1–C.12)
-**Fecha de revisión:** 07-12-2026
+**Fecha de revisión:** 07-12-2026 (revisiones 1–3) · 09-12-2026 (revisión 4, commit `0f135e4`)
 
 > Los niveles de esta revisión son **estimaciones** para orientar al grupo. No son una calificación. Cada nivel se apoya en evidencia citada del notebook o de sus salidas; donde no hay evidencia se indica «sin evidencia».
+
+---
+
+## Revisión 4 — 09-12-2026 (nuevo encuadre: regresión de los días de estada)
+
+> **El proyecto cambió.** Las revisiones 1–3 evaluaron otro notebook: una clasificación de la mortalidad hospitalaria con los datos de 2023. Esta versión (commit `0f135e4`, «notebook para revision») predice los **días de estada** de los egresos respiratorios (J00–J99) de 2023 y 2024. Sus hallazgos reemplazan a los anteriores. También se revisó el informe `MCDI517/entregas/MCDI517_S1_Grupo5.docx`, porque la rúbrica evalúa ahí C.1–C.3, C.6, C.7 y C.9–C.11.
+
+### 4.1 Resumen
+
+**Run All: APROBADO** (kernel real, carpeta vacía, 0 errores, unos 12 minutos). Nivel estimado: **Excelente en C.1 a C.8 y en C.11**; C.9 y C.10, Excelente con ajustes menores; C.12 no se puede verificar. El riesgo principal ya no es técnico: es la **declaración de uso de IA** (P1-1).
+
+### 4.2 Tabla por criterio (estimaciones, no calificación)
+
+| Criterio | Pts | Nivel estimado | Evidencia citada | Brecha o riesgo |
+|---|---|---|---|---|
+| C.1 Objetivo y viabilidad | 9 | Excelente | Notebook §1.1 y Tabla 1 del informe: los seis elementos («Problema», «Objetivo del proyecto», «Decisión que se apoya», «Variable objetivo · `DIAS_ESTADA`», «Tipo de problema · regresión», «Unidad de análisis · un egreso»). §1.2: viabilidad «por la pertinencia de los datos» y «por la utilidad para la decisión», con límites y tres supuestos. | Ninguna. El supuesto 1 (`DIAG1` al egreso) resuelve la inconsistencia P1-2 de las revisiones anteriores. |
+| C.2 Stakeholders | 9 | Excelente | §1.3 / Tabla 2: cinco stakeholders con los cuatro atributos; párrafo «Cómo delimitan el problema». | Ninguna. |
+| C.3 Requisitos | 9 | Excelente | §1.4 / Tabla 3: 3 funcionales, 4 no funcionales y 4 normativos, cada uno con stakeholder, restricción de los datos, prioridad y justificación; criterio de prioridad explícito («Alta = sin él la solución no es usable o no es lícita»). | Confirmar las fechas legales de RN1 (ver §4.5). |
+| C.4 Planificación | 9 | Excelente | §9 / Tablas 8–9: Ridge, Random Forest y HistGradientBoosting con pertinencia y limitación; prueba temporal 2023→2024 y CV agrupada de 5 pliegues por perfil; MAE ponderado como métrica de selección, con justificación y control del sesgo; prueba de funcionamiento (celda 59). | Ninguna. |
+| C.5 Implementación | 9 | Excelente | Descarga automática de ambos años (celda 7, **confirmada en la ejecución limpia**); concatenación 2023+2024 y *left join* `m:1` con el catálogo CIE-10 (celda 13, cobertura 100 % en J); nulos (celda 22), outliers (celda 25), duplicados agregados con peso (celda 30), variables nuevas (celda 28), exportación (celda 62). | Ninguna. |
+| C.6 Justificación | 9 | Excelente | §6.2 del notebook y Tabla 5 del informe: decisión, técnica, criterio y **efecto** con cifras (p. ej. «−125 filas; media 6,98 → 6,34; DE 70,2 → 11,3»; «Borrarlas sin ese peso habría elevado la estada media de 6,34 a 7,59 días»). | Ninguna. |
+| C.7 EDA | 9 | Excelente | Distribuciones (celdas 34 y 37), atípicos por grupo y edad (celda 40), Kruskal-Wallis con ε², Spearman y V de Cramér (celdas 45–46), interacción (celda 44), estabilidad con PSI (celda 49); interpretación en el notebook y en §2.4 del informe. | Ajustar una cifra (P2-1). |
+| C.8 Integridad | 9 | Excelente | Celda 55: 29 indicadores en 9 dimensiones con umbral, «Indicadores cumplidos: 29 de 29»; §8.1 y §2.5 del informe concluyen la aptitud indicador por indicador. | P2-2 (la unicidad se cumple por construcción). |
+| C.9 Ortografía | 3 | Excelente (estimado) | Informe con redacción académica y sin errores evidentes en la lectura completa. | Detalles en P3-4. |
+| C.10 APA | 3 | Excelente (estimado) | Informe: 17 referencias en orden alfabético, todas citadas en el texto y todas las citas con referencia; títulos en cursiva; DOI cuando existe. | Verificar Torres et al. (2025) y la Ley 21.855 (§4.5). |
+| C.11 Estructura | 3 | Excelente | Portada, índice, introducción, secciones 1–3 con título, conclusiones, referencias, declaración de IA y anexo de código. | Exportar a PDF (P1-2). |
+| C.12 Plazo | 3 | No verificable | La portada dice «Fecha: 13/12/2026», que es **domingo**; el instructivo fija el plazo el **martes de la semana 2 a las 23:59**. | Confirmar la fecha en la plataforma (§4.5). |
+
+### 4.3 Resultado de Run All
+
+**Veredicto: APROBADO.** Motor: `nbclient` con kernel Python 3 real (`.venv`: Python 3.12.10, pandas 3.0.6, scikit-learn 1.9.1, matplotlib 3.11.2, numpy 2.5.3, scipy 1.18.1). Se copió **solo el `.ipynb`** a una carpeta vacía: la celda 7 descargó `EGRESOS_2023.zip` y `EGRESOS_2024.zip` del DEIS y el notebook terminó sin errores en 716 s.
+
+| Condición | Estado | Detalle |
+|---|---|---|
+| 1. Ejecución limpia | ✅ | 0 errores; sin intervención manual (requiere conexión a internet) |
+| 2. Orden y estado guardado | ✅ | `execution_count` 1…27 sin saltos; 6 figuras guardadas; sin salidas de error. `verify.py` marca la celda 5 «sin salida», pero es un falso positivo: solo define `guardar()`, que llama a `plt.show()` |
+| 3. Portabilidad | ✅ | Rutas relativas a `Path.cwd()`; semilla fija (`SEED = 517`) |
+| 4. Consistencia | ✅ | Las salidas de la ejecución limpia son **idénticas** a las guardadas, salvo tres diferencias esperables: el mensaje de descarga (celda 7), el separador de rutas de Windows (celda 62) y una variación de Random Forest en el tercer decimal (RMSE 11,044 → 11,045; R² 0,061 → 0,060), probablemente por la plataforma (el notebook guardado se ejecutó en macOS). Ninguna cifra del texto cambia |
+| 5. Dependencias | ✅ | `requirements.txt` cubre lo importado (`GroupKFold(shuffle=True)` exige scikit-learn ≥ 1.6 y `boxplot(orientation=)` exige matplotlib ≥ 3.10, y ambos mínimos están declarados) |
+
+**Cifras tomadas de gráficos (N1), recalculadas desde el conjunto exportado:** todas coinciden: 25,0 % de estadas de 1 día; 33,6 % menores de 10 años y 39,9 % de 60 o más; 37,4 % influenza y neumonía, 18,9 % otras de vías altas; 79,4 % FONASA; 42,5 % RM; mediana de 14 días en supurativas; medias de 1,61 a 19,0 días por grupo; 5,94 días en menores de un año, de 3,65 a 4,60 entre 1 y 39 años y de 9,42 a 9,46 entre 60 y 79; 17,2 frente a 1,18 en «otras de vías altas»; 7,44 frente a 4,25 según el SNSS; 11,4 → 6,9 %, 17,3 → 20,4 % y 11,1 → 5,1 % entre 2023 y 2024. **La excepción es P2-1.**
+
+### 4.4 Correcciones priorizadas
+
+#### P1 — Afectan directamente el puntaje o la validez de la entrega
+
+**P1-1. Declaración de uso de IA (informe, sección «Declaración de uso de IA»).**
+- *Problema:* la declaración dice que Claude generó «el notebook completo (código, gráficos y textos) y el borrador de todas las secciones de este informe». El instructivo solo permite la IA para «organizar ideas, depurar errores de código (debugging) o mejorar la redacción» y prohíbe usarla para «producir respuestas completas ni redactar el informe». El campo «Revisión del equipo» sigue con el marcador «[COMPLETAR ANTES DE ENTREGAR…]».
+- *Qué hacer:* (a) completar el campo de revisión con lo que hizo cada integrante; (b) si el docente autorizó en el foro «Consultas al docente» un borrador hecho con IA, **citar esa autorización** en la declaración (fecha y enlace o texto de la respuesta); hoy no aparece; (c) si la autorización era solo para un borrador, el grupo debe poder mostrar qué reescribió con sus palabras; (d) la declaración nombra «Claude Sonnet 5.5»: si se usaron otros modelos o herramientas (por ejemplo, para esta validación se usó Claude Opus 5.5 en Claude Code), hay que declararlos. Ante cualquier duda, consultar al docente antes de entregar.
+
+**P1-2. El informe todavía es `.docx`.** El instructivo pide el informe «en formato PDF», con el nombre `MCDI517_S1_GrupoX`. Hay que exportar `MCDI517_S1_Grupo5.pdf` y confirmar en el PDF que el cuerpo tiene **entre 5 y 15 páginas sin el anexo**. Según el índice, la declaración de IA queda en la página 15 y el anexo en la 16, así que está **justo en el límite**. Arial 12 e interlineado 1,5 sí se cumplen en los estilos `Normal`, `Heading1` y `Heading2`.
+
+#### P2 — Precisión de la evidencia
+
+**P2-1. «50 % de los egresos fuera del SNSS» (notebook, celda 47; informe, §2.4 «Interacciones y colinealidad»).** El valor recalculado es **47,1 %** fuera del SNSS (y 5,5 % dentro, que el texto redondea bien a 6 %). Lo correcto es «47 %» o «casi la mitad».
+
+**P2-2. El indicador de unicidad se cumple por construcción (celda 55, indicador 2).** «Filas duplicadas = 0» siempre se cumple después del `groupby` de la celda 30. Para que tenga contenido, conviene mostrar también el valor de partida (73.915 repeticiones, el 25,2 % de los 293.337 egresos) y que la suma de pesos lo conserva, que ya se mide en el indicador de conservación.
+
+**P2-3. Una cifra que descansa en pocos casos (celda 47; informe, «Interacciones»).** Los «17,2 días» de los menores de un año en «otras de vías altas» corresponden a **45 egresos** (el mínimo es 30). Conviene indicar el *n* para que no se lea como un patrón robusto.
+
+#### P3 — Ajustes menores
+
+- **P3-1.** La lista de referencias **del notebook** (celda 64) no coincide con la del informe: no está en orden alfabético (Ley 19.628 aparece después de la 21.855), no incluye a Tukey, Kruskal y Wallis, Cramér, Breiman, Friedman, Hoerl y Kennard, Koenker y Bassett ni Willmott y Matsuura, y tiene referencias sin cita en el texto del notebook (Pedregosa et al., Maidana y Ruete). C.10 se evalúa en el informe, pero conviene copiar en el notebook la lista del informe.
+- **P3-2.** 15 celdas de código no tienen comentarios `#` (celdas 7, 10, 15, 17, 21, 22, 30, 31, 34, 37, 46, 52, 55, 58 y 62). La rúbrica no lo exige, pero ayuda a seguir el código.
+- **P3-3.** El tope P99,5 (68 días) y los volúmenes `log_vol_*` se calculan con todo 2023, incluidos los pliegues de validación. No afecta la prueba en 2024 ni usa el objetivo para predecir, pero la frase del informe «se ajustan solo con los datos de entrenamiento de cada pliegue» se refiere solo a la codificación y el escalado: conviene no extenderla al tope.
+- **P3-4.** Redacción del informe: «puntos naranjos» (nota de la Figura 3) debería decir «puntos naranja» o «anaranjados»; «a lo sumo 2 %» corresponde a 2,05 % (3,997 → 3,915), por lo que es más exacto escribir «cerca de 2 %».
+- **P3-5.** La celda 5 importa `re` sin usarlo, y el comentario de la celda 59 menciona «avisos de BLAS en macOS». Ambos son inocuos.
+
+### 4.5 Pendientes que solo el grupo puede confirmar
+
+1. **Autorización del docente para usar IA** y redacción final de la declaración (P1-1).
+2. **Fecha de entrega:** la portada dice 13/12/2026 (domingo); el instructivo, martes de la semana 2 a las 23:59. Verificar en la plataforma.
+3. **Hechos legales de RN1:** que la Ley 21.855 (23-11-2026) posterga la vigencia de la Ley 21.719 al 15-10-2027. No se pudo verificar en esta revisión; confirmarlo en la BCN.
+4. **Referencia de Torres et al. (2025):** confirmar volumen, número y páginas con el DOI.
+5. **Extensión del PDF** (P1-2) y **ejecución en el equipo de quien entrega**, con conexión a internet o con las carpetas `EGRESOS_2023/` y `EGRESOS_2024/` junto al notebook.
 
 ---
 
