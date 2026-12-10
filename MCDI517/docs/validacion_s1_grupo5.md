@@ -60,7 +60,7 @@
 2. **Exportar a PDF**, revisar la extensión y actualizar a mano el índice (P1-2, P3-6).
 3. **Fecha de entrega:** la portada dice 13/12/2026 (domingo); el instructivo, martes de la semana 2 a las 23:59.
 4. ~~**P2-3.**~~ ✅ Resuelto: se indica «solo 45 egresos, por lo que la cifra es inestable» en la celda 47 y en §2.4 del informe.
-5. **Redacción de la declaración de IA:** «donde leemos y validación cada sección» → «donde leemos y validamos cada sección».
+5. ~~Error de escritura en la declaración de IA.~~ ✅ Corregido: «donde leemos y validamos cada sección».
 
 ---
 
