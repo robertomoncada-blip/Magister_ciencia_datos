@@ -1,0 +1,8 @@
+﻿escenario,cumplen QL,cumplen SARSA,p Fisher,regret QL − SARSA,p Welch,SARSA con menor regret,p Welch (Holm)
+Base,9,10,1.0,0.0373,0.4119,True,1.0
+"Castigo alto (7,80 %)",10,10,1.0,0.1083,0.0448,True,0.3135
+"LGD 0,75",7,9,0.582,0.0423,0.3563,True,1.0
+"Fuga al bajar límite ×1,5",8,10,0.4737,0.0295,0.4808,True,1.0
+"Fuga al bajar límite ×4,5",9,9,1.0,-0.0158,0.3357,False,1.0
+Umbral R1 = 3 %,9,9,1.0,0.0484,0.2952,True,1.0
+Umbral R1 = 8 %,6,8,0.6285,0.0479,0.4336,True,1.0

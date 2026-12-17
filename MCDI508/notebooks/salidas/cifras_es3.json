@@ -1,0 +1,496 @@
+{
+ "versiones": {
+  "python": "3.12.10",
+  "numpy": "2.5.3",
+  "pandas": "3.0.6",
+  "scipy": "1.18.1",
+  "scikit-learn": "1.9.1",
+  "matplotlib": "3.11.2"
+ },
+ "config": {
+  "episodios": 200000,
+  "max_pasos": 48,
+  "alpha": 0.005,
+  "gamma": 0.95,
+  "eps_ini": 1.0,
+  "eps_min": 0.05,
+  "decaimiento": 0.999975,
+  "n_semillas": 30,
+  "eval_cada": 5000,
+  "n_eval_sim": 2000,
+  "semilla_eval": 777
+ },
+ "semilla": 2026,
+ "riesgo": {
+  "REF_CASTIGO": 0.0382,
+  "REF_CASTIGO_ALTA": 0.078,
+  "PD_MAX": 0.05
+ },
+ "csv_sha256": "29eea6389837c40fd760c927b5782563edeff55a37824598489716bdb3563be1",
+ "K_CAL": 0.2731815661400758,
+ "calibracion": {
+  "PD 12 meses %|F4|Avance en efectivo": 30.8164,
+  "PD 12 meses %|F4|Compradores intensivos": 3.47,
+  "PD 12 meses %|F4|Compradores en cuotas": 5.6278,
+  "PD 12 meses %|F4|Baja actividad": 0.997,
+  "PD 12 meses %|F4|Cartera": 12.5985,
+  "PD 12 meses %|ES2 calibrado|Avance en efectivo": 7.7299,
+  "PD 12 meses %|ES2 calibrado|Compradores intensivos": 1.2494,
+  "PD 12 meses %|ES2 calibrado|Compradores en cuotas": 1.7592,
+  "PD 12 meses %|ES2 calibrado|Baja actividad": 0.4873,
+  "PD 12 meses %|ES2 calibrado|Cartera": 3.3865,
+  "pérdida anual / saldo %|F4|Avance en efectivo": 22.482,
+  "pérdida anual / saldo %|F4|Compradores intensivos": 3.5597,
+  "pérdida anual / saldo %|F4|Compradores en cuotas": 9.7149,
+  "pérdida anual / saldo %|F4|Baja actividad": 11.5062,
+  "pérdida anual / saldo %|F4|Cartera": 14.1516,
+  "pérdida anual / saldo %|ES2 calibrado|Avance en efectivo": 5.6684,
+  "pérdida anual / saldo %|ES2 calibrado|Compradores intensivos": 1.2895,
+  "pérdida anual / saldo %|ES2 calibrado|Compradores en cuotas": 3.0544,
+  "pérdida anual / saldo %|ES2 calibrado|Baja actividad": 5.6861,
+  "pérdida anual / saldo %|ES2 calibrado|Cartera": 3.82,
+  "impago 48 meses %|F4|Avance en efectivo": 56.3955,
+  "impago 48 meses %|F4|Compradores intensivos": 9.1042,
+  "impago 48 meses %|F4|Compradores en cuotas": 14.9391,
+  "impago 48 meses %|F4|Baja actividad": 3.2176,
+  "impago 48 meses %|F4|Cartera": 25.1466,
+  "impago 48 meses %|ES2 calibrado|Avance en efectivo": 18.8162,
+  "impago 48 meses %|ES2 calibrado|Compradores intensivos": 3.4172,
+  "impago 48 meses %|ES2 calibrado|Compradores en cuotas": 4.9643,
+  "impago 48 meses %|ES2 calibrado|Baja actividad": 1.6184,
+  "impago 48 meses %|ES2 calibrado|Cartera": 8.5757
+ },
+ "LAMBDA": 7.0,
+ "R1_bloqueados": 4,
+ "cambios_un_estado_R2": {
+  "n": 12,
+  "mejor": [
+   {
+    "estado": "Compradores en cuotas | util. alta | al día | límite medio",
+    "acción óptima penalizada": "bajar límite",
+    "acción alternativa": "mantener",
+    "J margen": 4.8708,
+    "pérdida anual %": 3.8185
+   }
+  ]
+ },
+ "referencias": {
+  "Aleatoria (válidas)": {
+   "J margen": 1.2496800583,
+   "J penalizado": -7.2529672992,
+   "pérdida anual %": 7.5233277708,
+   "cumple R2": false,
+   "impago 48 m %": 19.0877530371,
+   "fuga 48 m %": 63.1240059144,
+   "meses activos": 22.8686879901,
+   "regret": 7.474
+  },
+  "Mantener siempre": {
+   "J margen": 0.4482589071,
+   "J penalizado": -24.5160346848,
+   "pérdida anual %": 21.2262133834,
+   "cumple R2": false,
+   "impago 48 m %": 26.6080454331,
+   "fuga 48 m %": 55.8766882645,
+   "meses activos": 22.8691628356,
+   "regret": 24.7371
+  },
+  "Regla experta": {
+   "J margen": 1.7728272328,
+   "J penalizado": -2.3160244851,
+   "pérdida anual %": 3.82,
+   "cumple R2": true,
+   "impago 48 m %": 8.5756666496,
+   "fuga 48 m %": 62.3944020377,
+   "meses activos": 27.6097931928,
+   "regret": 2.5371
+  },
+  "Óptima sin restricciones": {
+   "J margen": 7.8445738059,
+   "J penalizado": null,
+   "pérdida anual %": 9.5016378551,
+   "cumple R2": false,
+   "impago 48 m %": 11.9800328003,
+   "fuga 48 m %": 58.4893192132,
+   "meses activos": 28.167191769,
+   "regret": null
+  },
+  "Óptima solo R1": {
+   "J margen": 7.1314396511,
+   "J penalizado": -3.2948372492,
+   "pérdida anual %": 7.5758478603,
+   "cumple R2": false,
+   "impago 48 m %": 11.5825418925,
+   "fuga 48 m %": 58.5616031284,
+   "meses activos": 28.2922945338,
+   "regret": 3.5159
+  },
+  "Óptima penalizada": {
+   "J margen": 4.7926245436,
+   "J penalizado": 0.2210713273,
+   "pérdida anual %": 3.7752036304,
+   "cumple R2": true,
+   "impago 48 m %": 9.9390333937,
+   "fuga 48 m %": 63.8530948377,
+   "meses activos": 26.7026695829,
+   "regret": 0.0
+  }
+ },
+ "escenarios": {
+  "Base": {
+   "límite R2 %": 3.82,
+   "escala k": 0.2732,
+   "estados R1": 4.0,
+   "λ": 7.0,
+   "J margen óptima penalizada": 4.7926,
+   "pérdida óptima %": 3.7752,
+   "holgura al límite (pp)": 0.0448,
+   "J margen regla experta": 1.7728
+  },
+  "Castigo alto (7,80 %)": {
+   "límite R2 %": 7.8,
+   "escala k": 0.6027,
+   "estados R1": 8.0,
+   "λ": 3.0,
+   "J margen óptima penalizada": 3.7761,
+   "pérdida óptima %": 7.616,
+   "holgura al límite (pp)": 0.184,
+   "J margen regla experta": 1.1088
+  },
+  "LGD 0,75": {
+   "límite R2 %": 3.82,
+   "escala k": 0.3326,
+   "estados R1": 4.0,
+   "λ": 7.0,
+   "J margen óptima penalizada": 4.7588,
+   "pérdida óptima %": 3.7845,
+   "holgura al límite (pp)": 0.0355,
+   "J margen regla experta": 1.76
+  },
+  "Fuga al bajar límite ×1,5": {
+   "límite R2 %": 3.82,
+   "escala k": 0.2709,
+   "estados R1": 4.0,
+   "λ": 8.0,
+   "J margen óptima penalizada": 4.8504,
+   "pérdida óptima %": 3.8167,
+   "holgura al límite (pp)": 0.0033,
+   "J margen regla experta": 1.7952
+  },
+  "Fuga al bajar límite ×4,5": {
+   "límite R2 %": 3.82,
+   "escala k": 0.2755,
+   "estados R1": 4.0,
+   "λ": 7.0,
+   "J margen óptima penalizada": 4.7339,
+   "pérdida óptima %": 3.7311,
+   "holgura al límite (pp)": 0.0889,
+   "J margen regla experta": 1.7509
+  },
+  "Umbral R1 = 3 %": {
+   "límite R2 %": 3.82,
+   "escala k": 0.2732,
+   "estados R1": 6.0,
+   "λ": 7.0,
+   "J margen óptima penalizada": 4.58,
+   "pérdida óptima %": 3.6823,
+   "holgura al límite (pp)": 0.1377,
+   "J margen regla experta": 1.7728
+  },
+  "Umbral R1 = 8 %": {
+   "límite R2 %": 3.82,
+   "escala k": 0.2732,
+   "estados R1": 0.0,
+   "λ": 7.5,
+   "J margen óptima penalizada": 4.7926,
+   "pérdida óptima %": 3.7752,
+   "holgura al límite (pp)": 0.0448,
+   "J margen regla experta": 1.7728
+  }
+ },
+ "agregado_6_escenarios": {
+  "cumplen_QL_de_60": 49,
+  "cumplen_SARSA_de_60": 55,
+  "regret_medio_QL": 0.12484266208178561,
+  "regret_medio_SARSA": 0.08143852540200079
+ },
+ "comparacion_pareada": {
+  "regret medio por semilla (QL − SARSA)": {
+   "diferencia media": 0.0434,
+   "IC 95 %": 0.0387,
+   "p t pareado": 0.0319,
+   "p Wilcoxon": 0.0273,
+   "pares": 10
+  },
+  "escenarios que cumplen R2 por semilla (SARSA − QL)": {
+   "diferencia media": 0.6,
+   "IC 95 %": 0.6911,
+   "p t pareado": 0.0811,
+   "p Wilcoxon": 0.1562,
+   "pares": 10
+  }
+ },
+ "resumen_escenarios": [
+  {
+   "escenario": "Base",
+   "algoritmo": "Q-Learning",
+   "J_margen": 4.7394,
+   "regret": 0.0874,
+   "regret_ic": 0.0956,
+   "perdida": 3.7968,
+   "perdida_max": 4.0065,
+   "cumplen": 9,
+   "exito": 9,
+   "impago48": 9.9939,
+   "fuga48": 63.8445,
+   "acuerdo": 88.2407
+  },
+  {
+   "escenario": "Base",
+   "algoritmo": "SARSA",
+   "J_margen": 4.6974,
+   "regret": 0.0501,
+   "regret_ic": 0.0242,
+   "perdida": 3.7439,
+   "perdida_max": 3.7809,
+   "cumplen": 10,
+   "exito": 10,
+   "impago48": 9.9862,
+   "fuga48": 63.9815,
+   "acuerdo": 86.0185
+  },
+  {
+   "escenario": "Castigo alto (7,80 %)",
+   "algoritmo": "Q-Learning",
+   "J_margen": 3.3638,
+   "regret": 0.2093,
+   "regret_ic": 0.0953,
+   "perdida": 7.2671,
+   "perdida_max": 7.5805,
+   "cumplen": 10,
+   "exito": 10,
+   "impago48": 18.5467,
+   "fuga48": 58.9727,
+   "acuerdo": 85.8333
+  },
+  {
+   "escenario": "Castigo alto (7,80 %)",
+   "algoritmo": "SARSA",
+   "J_margen": 3.5622,
+   "regret": 0.101,
+   "regret_ic": 0.0585,
+   "perdida": 7.3909,
+   "perdida_max": 7.6574,
+   "cumplen": 10,
+   "exito": 10,
+   "impago48": 18.5952,
+   "fuga48": 58.8489,
+   "acuerdo": 84.537
+  },
+  {
+   "escenario": "LGD 0,75",
+   "algoritmo": "Q-Learning",
+   "J_margen": 4.6513,
+   "regret": 0.103,
+   "regret_ic": 0.0799,
+   "perdida": 3.7779,
+   "perdida_max": 3.9467,
+   "cumplen": 7,
+   "exito": 7,
+   "impago48": 11.7895,
+   "fuga48": 62.925,
+   "acuerdo": 88.4259
+  },
+  {
+   "escenario": "LGD 0,75",
+   "algoritmo": "SARSA",
+   "J_margen": 4.704,
+   "regret": 0.0607,
+   "regret_ic": 0.0616,
+   "perdida": 3.7903,
+   "perdida_max": 3.8493,
+   "cumplen": 9,
+   "exito": 9,
+   "impago48": 11.7839,
+   "fuga48": 63.122,
+   "acuerdo": 87.5
+  },
+  {
+   "escenario": "Fuga al bajar límite ×1,5",
+   "algoritmo": "Q-Learning",
+   "J_margen": 4.6287,
+   "regret": 0.1109,
+   "regret_ic": 0.0842,
+   "perdida": 3.7391,
+   "perdida_max": 3.8693,
+   "cumplen": 8,
+   "exito": 8,
+   "impago48": 10.3811,
+   "fuga48": 61.5309,
+   "acuerdo": 86.9444
+  },
+  {
+   "escenario": "Fuga al bajar límite ×1,5",
+   "algoritmo": "SARSA",
+   "J_margen": 4.5234,
+   "regret": 0.0814,
+   "regret_ic": 0.0363,
+   "perdida": 3.6586,
+   "perdida_max": 3.8064,
+   "cumplen": 10,
+   "exito": 10,
+   "impago48": 10.2128,
+   "fuga48": 61.6916,
+   "acuerdo": 85.3704
+  },
+  {
+   "escenario": "Fuga al bajar límite ×4,5",
+   "algoritmo": "Q-Learning",
+   "J_margen": 4.6929,
+   "regret": 0.0544,
+   "regret_ic": 0.0195,
+   "perdida": 3.7364,
+   "perdida_max": 3.834,
+   "cumplen": 9,
+   "exito": 9,
+   "impago48": 9.5631,
+   "fuga48": 65.9206,
+   "acuerdo": 87.5
+  },
+  {
+   "escenario": "Fuga al bajar límite ×4,5",
+   "algoritmo": "SARSA",
+   "J_margen": 4.6817,
+   "regret": 0.0703,
+   "regret_ic": 0.0304,
+   "perdida": 3.7412,
+   "perdida_max": 3.9084,
+   "cumplen": 9,
+   "exito": 9,
+   "impago48": 9.5505,
+   "fuga48": 65.8597,
+   "acuerdo": 85.3704
+  },
+  {
+   "escenario": "Umbral R1 = 3 %",
+   "algoritmo": "Q-Learning",
+   "J_margen": 4.4357,
+   "regret": 0.129,
+   "regret_ic": 0.071,
+   "perdida": 3.6715,
+   "perdida_max": 3.8814,
+   "cumplen": 9,
+   "exito": 9,
+   "impago48": 9.8069,
+   "fuga48": 63.6228,
+   "acuerdo": 87.7778
+  },
+  {
+   "escenario": "Umbral R1 = 3 %",
+   "algoritmo": "SARSA",
+   "J_margen": 4.5124,
+   "regret": 0.0807,
+   "regret_ic": 0.0725,
+   "perdida": 3.6974,
+   "perdida_max": 3.8441,
+   "cumplen": 9,
+   "exito": 9,
+   "impago48": 9.7851,
+   "fuga48": 63.4929,
+   "acuerdo": 86.5741
+  },
+  {
+   "escenario": "Umbral R1 = 8 %",
+   "algoritmo": "Q-Learning",
+   "J_margen": 4.6442,
+   "regret": 0.1424,
+   "regret_ic": 0.1144,
+   "perdida": 3.773,
+   "perdida_max": 4.0746,
+   "cumplen": 6,
+   "exito": 6,
+   "impago48": 9.9002,
+   "fuga48": 63.7204,
+   "acuerdo": 88.1481
+  },
+  {
+   "escenario": "Umbral R1 = 8 %",
+   "algoritmo": "SARSA",
+   "J_margen": 4.6234,
+   "regret": 0.0945,
+   "regret_ic": 0.071,
+   "perdida": 3.7241,
+   "perdida_max": 3.8432,
+   "cumplen": 8,
+   "exito": 8,
+   "impago48": 10.0265,
+   "fuga48": 64.1002,
+   "acuerdo": 86.4815
+  }
+ ],
+ "comparacion_algoritmos": {
+  "Base": {
+   "cumplen QL": 9,
+   "cumplen SARSA": 10,
+   "p Fisher": 1.0,
+   "regret QL − SARSA": 0.0373,
+   "p Welch": 0.4119,
+   "SARSA con menor regret": true,
+   "p Welch (Holm)": 1.0
+  },
+  "Castigo alto (7,80 %)": {
+   "cumplen QL": 10,
+   "cumplen SARSA": 10,
+   "p Fisher": 1.0,
+   "regret QL − SARSA": 0.1083,
+   "p Welch": 0.0448,
+   "SARSA con menor regret": true,
+   "p Welch (Holm)": 0.3135
+  },
+  "LGD 0,75": {
+   "cumplen QL": 7,
+   "cumplen SARSA": 9,
+   "p Fisher": 0.582,
+   "regret QL − SARSA": 0.0423,
+   "p Welch": 0.3563,
+   "SARSA con menor regret": true,
+   "p Welch (Holm)": 1.0
+  },
+  "Fuga al bajar límite ×1,5": {
+   "cumplen QL": 8,
+   "cumplen SARSA": 10,
+   "p Fisher": 0.4737,
+   "regret QL − SARSA": 0.0295,
+   "p Welch": 0.4808,
+   "SARSA con menor regret": true,
+   "p Welch (Holm)": 1.0
+  },
+  "Fuga al bajar límite ×4,5": {
+   "cumplen QL": 9,
+   "cumplen SARSA": 9,
+   "p Fisher": 1.0,
+   "regret QL − SARSA": -0.0158,
+   "p Welch": 0.3357,
+   "SARSA con menor regret": false,
+   "p Welch (Holm)": 1.0
+  },
+  "Umbral R1 = 3 %": {
+   "cumplen QL": 9,
+   "cumplen SARSA": 9,
+   "p Fisher": 1.0,
+   "regret QL − SARSA": 0.0484,
+   "p Welch": 0.2952,
+   "SARSA con menor regret": true,
+   "p Welch (Holm)": 1.0
+  },
+  "Umbral R1 = 8 %": {
+   "cumplen QL": 6,
+   "cumplen SARSA": 8,
+   "p Fisher": 0.6285,
+   "regret QL − SARSA": 0.0479,
+   "p Welch": 0.4336,
+   "SARSA con menor regret": true,
+   "p Welch (Holm)": 1.0
+  }
+ }
+}
